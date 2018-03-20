@@ -1,0 +1,3 @@
+Welcome to the Huang_CashierSystem wiki!
+  本软件为采用Winform技术开发的简单收银系统，数据库采用Access,安装此软件需要安装Office2010正式版以上，必须包括EXCEL,ACCESS ,AccessDatabaseEngine ,以及Net.4.6.1
+ 
